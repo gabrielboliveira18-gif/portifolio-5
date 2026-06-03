@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Atividade 5</h1>
+
+    <h3>Lista de Compras</h3>
+    
+    <input type="text" id="produto">
+    <button id="adicionarBtn">Adicionar</button>
+    
+    <p id="lista"></p>
+
+    <script>
+        const campoProduto = document.getElementById('produto');
+        const botaoAdicionar = document.getElementById('adicionarBtn');
+        const paragrafoLista = document.getElementById('lista');
+
+        botaoAdicionar.addEventListener('click', function() {
+         const novoProduto = campoProduto.value;
+
+         if (novoProduto.trim() !== "") {
+              paragrafoLista.innerHTML += novoProduto + "<br>";
+                campoProduto.value = ""; 
+             campoProduto.focus();
+         }
+        });
+    </script>
+</body>
+</html>
